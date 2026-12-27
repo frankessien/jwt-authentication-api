@@ -30,8 +30,8 @@ authentication and role-based authorization.
 ## Getting Started
 
 ```bash
-git clone https://github.com/yourusername/equipment-rental-api.git
-cd equipment-rental-api
+git clone https://github.com/frankessien/jwt-authentication-api.git
+cd jwt-authentication-api
 dotnet restore
 dotnet ef database update
 dotnet run
